@@ -73,9 +73,9 @@ export default function LandingPage() {
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={false}
       features={[
-        { title: "Interior Detail", description: "Deep cleaning and leather rejuvenation.", imageSrc: "http://img.b2bpic.net/free-photo/man-polishing-car-inside-car-service_1303-26883.jpg", titleImageSrc: "http://img.b2bpic.net/free-photo/restorer-works-ancient-golden-icon_1398-3356.jpg", buttonText: "Request Service" },
-        { title: "Exterior Detail", description: "Hand wash and professional paint care.", imageSrc: "http://img.b2bpic.net/free-photo/high-angle-hand-spraying-powder-paint-vehicle_23-2149878799.jpg", titleImageSrc: "http://img.b2bpic.net/free-photo/side-view-ablution-bottle-with-copy-space_23-2148561082.jpg", buttonText: "Request Service" },
-        { title: "Full Detail", description: "Complete interior and exterior overhaul.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-cleaning-car-exterior_23-2148194141.jpg", titleImageSrc: "http://img.b2bpic.net/free-vector/mechanic-tools_23-2147506403.jpg", buttonText: "Request Service" },
+        { title: "Interior Detail", description: "Deep cleaning and leather rejuvenation.", imageSrc: "http://img.b2bpic.net/free-photo/man-polishing-car-inside-car-service_1303-26883.jpg", titleImageSrc: "http://img.b2bpic.net/free-photo/restorer-works-ancient-golden-icon_1398-3356.jpg", buttonText: "Schedule Now", buttonHref: "https://tally.so/r/aQjogy" },
+        { title: "Exterior Detail", description: "Hand wash and professional paint care.", imageSrc: "http://img.b2bpic.net/free-photo/high-angle-hand-spraying-powder-paint-vehicle_23-2149878799.jpg", titleImageSrc: "http://img.b2bpic.net/free-photo/side-view-ablution-bottle-with-copy-space_23-2148561082.jpg", buttonText: "Schedule Now", buttonHref: "https://tally.so/r/aQjogy" },
+        { title: "Full Detail", description: "Complete interior and exterior overhaul.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-cleaning-car-exterior_23-2148194141.jpg", titleImageSrc: "http://img.b2bpic.net/free-vector/mechanic-tools_23-2147506403.jpg", buttonText: "Schedule Now", buttonHref: "https://tally.so/r/aQjogy" },
       ]}
       title="Our Services"
       description="Tailored care for your vehicle's specific needs."
@@ -144,7 +144,7 @@ export default function LandingPage() {
     <div className="flex flex-col items-center justify-center py-24 px-6">
         <h2 className="text-4xl font-bold mb-8">Ready to get started?</h2>
         <ButtonShiftHover 
-            text="Book Your Service Now"
+            text="Schedule Now"
             href="https://tally.so/r/aQjogy"
         />
     </div>
@@ -154,7 +154,7 @@ export default function LandingPage() {
       <FooterSimple
       columns={[
         { title: "Quick Links", items: [{ label: "Home", href: "#hero" }, { label: "Services", href: "#features" }] },
-        { title: "Contact", items: [{ label: "Email Us", href: "mailto:hello@autodetailing.com" }] },
+        { title: "Contact", items: [{ label: "Schedule Now", href: "https://tally.so/r/aQjogy" }] },
       ]}
       bottomLeftText="© 2024 Auto Detailing Service"
       bottomRightText="All Rights Reserved"
