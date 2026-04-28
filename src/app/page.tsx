@@ -11,7 +11,7 @@ import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleAp
 import ProductCardFour from '@/components/sections/product/ProductCardFour';
 import TestimonialCardTwelve from '@/components/sections/testimonial/TestimonialCardTwelve';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
-import { Award, CheckCircle, Smile, ArrowRight } from "lucide-react";
+import { Award, CheckCircle, Smile } from "lucide-react";
 import ButtonShiftHover from '@/components/button/ButtonShiftHover/ButtonShiftHover';
 
 export default function LandingPage() {
@@ -53,7 +53,7 @@ export default function LandingPage() {
       enableKpiAnimation={true}
       imageSrc="http://img.b2bpic.net/free-photo/closeup-vertical-shot-old-car-front-side_181624-25330.jpg"
       mediaAnimation="slide-up"
-      buttons={[{ text: "Schedule Now", href: "https://external-booking-link.com" }]}
+      buttons={[{ text: "Schedule Now", href: "https://tally.so/r/aQjogy" }]}
     />
   </div>
 
@@ -145,7 +145,7 @@ export default function LandingPage() {
         <h2 className="text-4xl font-bold mb-8">Ready to get started?</h2>
         <ButtonShiftHover 
             text="Book Your Service Now"
-            href="https://external-booking-link.com"
+            href="https://tally.so/r/aQjogy"
         />
     </div>
   </div>
